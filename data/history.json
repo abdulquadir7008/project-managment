@@ -1,0 +1,172 @@
+{
+    "c67C6E983": [
+        {
+            "id": "69d5f4acbbc87",
+            "date": "2026-04-08 08:24:44",
+            "type": "task",
+            "note": "Task completed: I have modify the servies (\u20b95,000.00 added to bill)",
+            "user": "Admin"
+        },
+        {
+            "id": "69d5f1632a2f0",
+            "date": "2026-04-08 08:10:43",
+            "type": "task",
+            "note": "Task created: Maintenance \u2014 I have modify the servies",
+            "user": "Admin"
+        },
+        {
+            "id": "69d5f1512360f",
+            "date": "2026-04-08 08:10:25",
+            "type": "task",
+            "note": "Task deleted: I have modify the servies",
+            "user": "Admin"
+        },
+        {
+            "id": "69d5f06fe6cad",
+            "date": "2026-04-08 08:06:39",
+            "type": "task",
+            "note": "Task created: Development \u2014 I have modify the servies",
+            "user": "Admin"
+        },
+        {
+            "id": "69d5c1aa728bf",
+            "date": "2026-04-08 04:47:06",
+            "type": "created",
+            "note": "Client created",
+            "user": "Admin"
+        }
+    ],
+    "cF34E57A4": [
+        {
+            "id": "6a07fcb2c70d2",
+            "date": "2026-05-16 07:12:18",
+            "type": "invoice",
+            "note": "Invoice marked as Paid",
+            "user": "Admin"
+        },
+        {
+            "id": "6a07fae2e9009",
+            "date": "2026-05-16 07:04:34",
+            "type": "task",
+            "note": "Task deleted: Login form validation issue",
+            "user": "Admin"
+        },
+        {
+            "id": "6a07fa9cafbed",
+            "date": "2026-05-16 07:03:24",
+            "type": "task",
+            "note": "Task completed: Website, Email, and Server Maitencance (\u20b95,000.00 added to bill)",
+            "user": "Admin"
+        },
+        {
+            "id": "6a07f7bc20d7b",
+            "date": "2026-05-16 06:51:08",
+            "type": "updated",
+            "note": "Client details updated",
+            "user": "Admin"
+        },
+        {
+            "id": "6a07f78ca8c91",
+            "date": "2026-05-16 06:50:20",
+            "type": "updated",
+            "note": "Client details updated",
+            "user": "Admin"
+        },
+        {
+            "id": "69f987d879cec",
+            "date": "2026-05-05 08:02:00",
+            "type": "updated",
+            "note": "Client details updated",
+            "user": "Admin"
+        },
+        {
+            "id": "69d5c3665ccd0",
+            "date": "2026-04-08 04:54:30",
+            "type": "created",
+            "note": "Client created",
+            "user": "Admin"
+        }
+    ],
+    "c15D5499B": [
+        {
+            "id": "69d5c427a1bc9",
+            "date": "2026-04-08 04:57:43",
+            "type": "created",
+            "note": "Client created",
+            "user": "Admin"
+        }
+    ],
+    "cDF66EEBD": [
+        {
+            "id": "69d5c49f6bc1c",
+            "date": "2026-04-08 04:59:43",
+            "type": "created",
+            "note": "Client created",
+            "user": "Admin"
+        }
+    ],
+    "c315A8F61": [
+        {
+            "id": "69d5c775ae06b",
+            "date": "2026-04-08 05:11:49",
+            "type": "updated",
+            "note": "Client details updated",
+            "user": "Admin"
+        },
+        {
+            "id": "69d5c5bc5c568",
+            "date": "2026-04-08 05:04:28",
+            "type": "created",
+            "note": "Client created",
+            "user": "Admin"
+        }
+    ],
+    "c7FEA8DC1": [
+        {
+            "id": "69f986f3a3828",
+            "date": "2026-05-05 07:58:11",
+            "type": "updated",
+            "note": "Client details updated",
+            "user": "Admin"
+        },
+        {
+            "id": "69f9863e3896a",
+            "date": "2026-05-05 07:55:10",
+            "type": "note",
+            "note": "Paid",
+            "user": "Admin"
+        },
+        {
+            "id": "69f98608d655b",
+            "date": "2026-05-05 07:54:16",
+            "type": "updated",
+            "note": "Client details updated",
+            "user": "Admin"
+        },
+        {
+            "id": "69d5c674eae6a",
+            "date": "2026-04-08 05:07:32",
+            "type": "created",
+            "note": "Client created",
+            "user": "Admin"
+        }
+    ],
+    "cC1535289": [
+        {
+            "id": "69d5cd8633999",
+            "date": "2026-04-08 05:37:42",
+            "type": "created",
+            "note": "Client created",
+            "user": "Admin"
+        }
+    ],
+    "c61B384A9": [
+        {
+            "id": "6a0814537d569",
+            "date": "2026-05-16 08:53:07",
+            "type": "created",
+            "note": "Client created",
+            "user": "Admin"
+        }
+    ]
+}
